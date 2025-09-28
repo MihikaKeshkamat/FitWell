@@ -1,0 +1,50 @@
+{
+  "project_info": {
+    "project_number": "323482353927",
+    "project_id": "my-fitwell-app",
+    "storage_bucket": "my-fitwell-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323482353927:android:124014550d0bc1ad3205a2",
+        "android_client_info": {
+          "package_name": "com.mihika.fitwell"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "323482353927-2uquhgovqchumsbdb1fu023ovnnfotd3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mihika.fitwell",
+            "certificate_hash": "7c6a9ad34fcc29446b61ed25f6a5685a58e50eea"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCraKE0m0Ct1oft-GBBG8hVSvWcef_dNsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "323482353927-i7j9u3687r00bn3kfduma300sma34ul0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "323482353927-og66t9en2o6hq1sf0jlh5fv5k8ki44f4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mihika17.fitwellapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
